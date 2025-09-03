@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { TrashIcon, PencilIcon, CheckIcon } from "@heroicons/react/16/solid";
+import { TrashIcon, PencilIcon, CheckIcon } from "@heroicons/react/24/solid";
 
 export default function TodoItem({ tarea, toggleComplete, eliminarTarea, editarTarea }) {
   const [editando, setEditando] = useState(false);
